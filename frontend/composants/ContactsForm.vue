@@ -5,7 +5,7 @@
       <div class="contact-container">
         <div class="contact-info">
           <!-- ... Info contact statique ... -->
-          <h3>Informations</h3>
+          <h3>Informationgis</h3>
           <p>Abidjan, Côte d'Ivoire</p>
           <p>Ivan.coulibaly98@gmail.com</p>
         </div>
@@ -15,7 +15,6 @@
               v-model="form.name"
               type="text"
               placeholder="Nom"
-              required
               class="form-control"
             />
             <input
